@@ -1,0 +1,6 @@
+{
+  "name": "Laporan Keuangan",
+  "description": "Aplikasi pelaporan keuangan pintar dengan sinkronisasi mutasi rekening bank, e-wallet, visualisasi grafik, dan otomatisasi kategori cerdas bertenaga Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
